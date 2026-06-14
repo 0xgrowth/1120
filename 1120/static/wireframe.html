@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wireframe - Kana Battle (Arcade)</title>
+  <link rel="stylesheet" href="wireframe.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>Wireframe: Arcade Scenes & Flow</h1>
+      <nav>
+        <a href="/">Back to Game</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="scenes">
+        <article class="scene" id="scene-title">
+          <h2>Title Screen</h2>
+          <div class="placeholder">
+            <div class="logo">Kana Battle</div>
+            <div class="title-controls">
+              <button id="startBtn">Start</button>
+              <div class="highscore">High Score: 0</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" id="scene-battle" style="display:none">
+          <h2>Battle Scene</h2>
+          <div class="row">
+            <div class="card">
+              <img class="icon player" src="icons/player.svg" alt="Player" />
+              <div class="label">Player</div>
+            </div>
+            <div class="card">
+              <img class="icon monster" src="icons/monster.svg" alt="Monster" />
+              <div class="label">Monster</div>
+            </div>
+          </div>
+          <div class="hud">
+            <div class="hp">HP bars / level</div>
+            <div class="prompt">Question area</div>
+            <div class="controls">Answer input / Submit</div>
+          </div>
+          <div class="scene-actions">
+            <button id="btnVictory">Simulate Victory</button>
+            <button id="btnGameOver">Simulate Game Over</button>
+          </div>
+        </article>
+
+        <article class="scene" id="scene-victory">
+          <h2>Victory</h2>
+          <div class="placeholder">XP gain / Next Monster</div>
+        </article>
+
+        <article class="scene" id="scene-gameover">
+          <h2>Game Over</h2>
+          <div class="placeholder">Retry / Share Score</div>
+        </article>
+      </section>
+
+      <aside class="notes">
+        <h3>Flow</h3>
+        <ol>
+          <li>Title -> Start</li>
+          <li>Battle loop: fetch question -> answer -> resolve -> animate</li>
+          <li>Victory -> choose next / level up</li>
+          <li>Game Over -> restart / leaderboard</li>
+        </ol>
+      </aside>
+    </main>
+
+    <footer>
+      <small>Wireframe — placeholder shapes only</small>
+    </footer>
+  <script src="wireframe.js"></script>
+  </div>
+</body>
+</html>

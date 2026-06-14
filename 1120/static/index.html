@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kana Battle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wave-bg">
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+    <div class="wave wave-3"></div>
+  </div>
+  <div class="crt-overlay"></div>
+  <div class="scene" id="scene-title">
+    <div class="container">
+      <h1>Kana Battle</h1>
+      <div class="title-cta">
+        <button id="startBtn">Start Game</button>
+        <button id="musicToggle">Music: On</button>
+        <a href="/wireframe.html" class="link">Wireframe</a>
+      </div>
+      <p class="muted">Arcade-style kana practice</p>
+    </div>
+  </div>
+
+  <div class="scene" id="scene-battle" style="display:none">
+    <div class="container arcade-panel">
+      <header class="battle-header">
+        <div class="player-status">
+          <img src="icons/player.svg" alt="Player" class="avatar avatar-player" />
+          <div>
+            <div class="label">Player</div>
+            <div id="player" class="hp-bar">Player HP: --</div>
+          </div>
+        </div>
+        <div class="battle-title">Battle Arena</div>
+        <div class="monster-status">
+          <img src="icons/monster.svg" alt="Monster" class="avatar avatar-monster" />
+          <div>
+            <div class="label">Monster</div>
+            <div id="monster" class="hp-bar">Monster HP: --</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="battle-board">
+        <div class="arena-card arena-card-player">
+          <div class="arena-label">Hero</div>
+        </div>
+        <div class="arena-card arena-card-monster">
+          <div class="arena-label">Slime</div>
+        </div>
+      </div>
+
+      <div class="question question-arcade">
+        <div id="japanese">Loading...</div>
+        <input id="answer" placeholder="type romaji" autocomplete="off" />
+        <button id="submit">Submit</button>
+      </div>
+
+      <div id="message" class="message message-arcade"></div>
+      <div class="battle-controls">
+        <button id="next" style="display:none">Next</button>
+        <button id="restart" style="display:none">Restart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene" id="scene-victory" style="display:none">
+    <div class="container">
+      <h1>Victory!</h1>
+      <p id="victoryMsg">You defeated the monster.</p>
+      <div class="scene-actions">
+        <button id="victoryContinue">Next Monster</button>
+        <button id="victoryTitle">Title</button>
+      </div>
+      <div class="submit-score">
+        <input id="playerName" placeholder="Your name" />
+        <button id="submitScore">Submit Score</button>
+        <button id="viewLeaderboard">View Leaderboard</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene" id="scene-gameover" style="display:none">
+    <div class="container">
+      <h1>Game Over</h1>
+      <p id="gameoverMsg">You were defeated.</p>
+      <div class="scene-actions">
+        <button id="goRestart">Restart</button>
+        <button id="goTitle">Title</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

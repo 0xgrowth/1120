@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Leaderboard - Kana Battle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Leaderboard</h1>
+    <ol id="leaderList"></ol>
+    <div class="scene-actions">
+      <button id="backBtn">Back</button>
+      <button id="homeBtn">Home</button>
+    </div>
+  </div>
+  <script>
+    async function api(path, opts){ const r = await fetch(path, opts); return await r.json(); }
+    async function load(){ const list = await api('/api/leaderboard'); const ol = document.getElementById('leaderList'); ol.innerHTML=''; list.forEach(item=>{ const li = document.createElement('li'); li.textContent = item.name + ' — ' + item.score; ol.appendChild(li); }); }
+    window.addEventListener('load', ()=>{ load(); document.getElementById('backBtn').addEventListener('click', ()=>history.back()); document.getElementById('homeBtn').addEventListener('click', ()=>location.href='/'); });
+  </script>
+</body>
+</html>

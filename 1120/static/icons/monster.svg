@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 64 64">
+  <ellipse cx="32" cy="34" rx="18" ry="12" fill="#f97316" />
+  <circle cx="24" cy="30" r="2" fill="#111827" />
+  <circle cx="40" cy="30" r="2" fill="#111827" />
+  <path d="M20 40 C26 46, 38 46, 44 40" stroke="#7c2d12" stroke-width="2" fill="none" />
+  <text x="32" y="52" font-size="6" text-anchor="middle" fill="#fff">Slime</text>
+</svg>
